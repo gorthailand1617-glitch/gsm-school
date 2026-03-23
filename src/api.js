@@ -2,7 +2,7 @@
 // api.js — ตัวกลางคุยกับ Apps Script Backend
 // ====================================================
 
-const BACKEND_URL = 'วาง Apps Script URL ตรงนี้';
+const BACKEND_URL = 'https://script.google.com/u/0/home/projects/16bQg_iMVfCQCQT6ywEt7baIxOLBGix3J5IDYB6Qy8HaKUi1IOFqNmpZ1/edit';
 // ตัวอย่าง: 'https://script.google.com/macros/s/AKfycb.../exec'
 
 // ฟังก์ชันกลางสำหรับส่งคำสั่ง
